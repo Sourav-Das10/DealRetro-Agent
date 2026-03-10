@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openpyxl
+pillow
+requests
+python-multipart
+flask
+pandas
+requests
+python-pptx
